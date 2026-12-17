@@ -590,7 +590,7 @@ async function renderAddScreen(user, row){
   input.addEventListener('keydown', e=>{ if(e.key==='Enter') addItem(input.value, true); });
 
   document.getElementById('logoutLink').onclick = async ()=>{
-    await sbClient.auth.signOut();
+    await sbClient.auth.signOut({ scope: 'local' });
     renderLogin();
   };
 }

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'fridge-app-v3';
+const CACHE_NAME = 'fridge-app-v4';
 const APP_SHELL = [
   './index.html',
   './manifest.json',

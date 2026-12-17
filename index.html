@@ -3203,7 +3203,7 @@ async function renderSharedList(containerId, rowId, force){
 }
 async function doLogout(){
   try{ await disablePush(); }catch(e){}
-  await sbClient.auth.signOut();
+  await sbClient.auth.signOut({ scope: 'local' });
   subscribeShoppingRealtime(null);
   currentUser = null;
   activeShoppingRowId = null;
